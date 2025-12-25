@@ -12,3 +12,6 @@ Plans for the next major functionality/Epics are as follows (in no particular or
 * Add a demo Dashboard to the Quickstart Guide
 * Add Unit Tests
 * Move Client reserved States to individual API calls
+* Splitting Zip files into chunks when necessary
+* Adding zip file encryption
+* Integrating support for external File Storage endpoints (such as Azure Storage Accounts)
