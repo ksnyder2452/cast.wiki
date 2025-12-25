@@ -5,8 +5,8 @@ Plans for the next major functionality/Epics are as follows (in no particular or
   * Refine the Filter functionality
 * Add support for AI/LLMs. The Use Case should be centered around searching through all documentation and the database instance to answer questions
 * Add a Typescript Client plugin. Functionality should match the .Net and Java Client plugins
-* Add a self-contained Docker Container
-* Add Authentication
+* Add a self-contained (sample) Docker Container
+* Add Authentication to the Execution UI
 * Add support for File Downloads
 * Add support for an Environment Service and Environment UI (creation and administration of client Environments)
 * Add a demo Dashboard to the Quickstart Guide
