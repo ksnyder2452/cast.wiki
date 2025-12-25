@@ -18,3 +18,4 @@ Plans for the next major functionality/Epics are as follows (in no particular or
 * Add more Use Cases
 * Cleanup folder structure
 * Add more Helper tools and files
+* Refine the setup process
